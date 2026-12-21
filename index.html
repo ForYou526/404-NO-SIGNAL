@@ -618,7 +618,7 @@ OR TRY AGAIN LATER.</span></div>
         <button type="button" class="tn" role="tab" aria-selected="false" data-ch="maroon" data-hot><i>CH 02</i><span>MAROON</span></button>
       </div>
       <div class="vpw"><div class="vp insp" id="vp">
-        <figure class="pf on" data-ch="blue"><img src="img/jersey-blue.webp" width="1500" height="1167" alt="NOCHTRA 404 mesh jersey in royal blue" decoding="async"></figure>
+        <figure class="pf on" data-ch="blue"><img src="./jersey-blue.webp" width="1500" height="1167" alt="NOCHTRA 404 mesh jersey in royal blue" decoding="async"></figure>
         <figure class="pf" data-ch="maroon"><img src="img/jersey-maroon.webp" width="1500" height="1177" alt="NOCHTRA 404 mesh jersey in maroon" decoding="async"></figure>
         <div class="hs" id="hs"></div>
         <div class="loupe" aria-hidden="true"><span>x2.4</span></div>
@@ -1306,7 +1306,7 @@ $$('.osd a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();RV.go(
 let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{sizeHero();sizeBands();sizeNoise();barcode();if(A.length)retarget();mqHalf=$('#mqIn').scrollWidth/2;reelUpdate();hasST&&ScrollTrigger.refresh()},200)});
 
 /* ---------- product stages: one per colourway ---------- */
-const IMG={blue:'img/jersey-blue.webp',maroon:'img/jersey-maroon.webp'},AR={blue:1167/1500,maroon:1177/1500},DIM={blue:[1500,1167],maroon:[1500,1177]};
+const IMG={blue:'./jersey-blue.webp',maroon:'img/jersey-maroon.webp'},AR={blue:1167/1500,maroon:1177/1500},DIM={blue:[1500,1167],maroon:[1500,1177]};
 const CHD={
   blue:{n:'01',name:'ROYAL BLUE',glow:'rgba(65,105,168,.5)',hs:[
     {x:.471,y:.377,s:'r',t:'CHEST EMBLEM',d:'Fine-line NOCHTRA emblem in warm gold, set high on the chest.'},
@@ -1552,7 +1552,7 @@ function gateFX(gate){
 const fontsReady=Promise.race([
   (document.fonts?Promise.all([document.fonts.load('400 120px Michroma'),document.fonts.load('400 16px "Share Tech Mono"')]):Promise.resolve()),
   new Promise(r=>setTimeout(r,2500))]).catch(()=>{});
-const ASSETS=['img/jersey-blue.webp','img/jersey-maroon.webp','img/models-a.jpg','img/models-b.jpg','img/crop-blue.jpg','img/crop-maroon.jpg'];
+const ASSETS=['./jersey-blue.webp','img/jersey-maroon.webp','img/models-a.jpg','img/models-b.jpg','img/crop-blue.jpg','img/crop-maroon.jpg'];
 const BLOG=[[0,'> NOCHTRA // SIGNAL RECEIVER'],[6,'> SWEEPING 87.5 → 404.0 MHz'],[24,'> LOADING TRANSMISSION [JERSEY x2]'],[46,'> LOADING FIELD FRAMES [MODELS x2]'],[66,'> INTERFERENCE ... 63%'],[82,'> CALIBRATING CRT ... OK'],[96,'> CARRIER FOUND']];
 const PAL=['#E5E2E0','#4169A8','#263F78','#8B183F','#64152D','#E5E2E0','#08080B'];
 function runBoot(){
