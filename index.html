@@ -619,7 +619,7 @@ OR TRY AGAIN LATER.</span></div>
       </div>
       <div class="vpw"><div class="vp insp" id="vp">
         <figure class="pf on" data-ch="blue"><img src="./jersey-blue.webp" width="1500" height="1167" alt="NOCHTRA 404 mesh jersey in royal blue" decoding="async"></figure>
-        <figure class="pf" data-ch="maroon"><img src="img/jersey-maroon.webp" width="1500" height="1177" alt="NOCHTRA 404 mesh jersey in maroon" decoding="async"></figure>
+        <figure class="pf" data-ch="maroon"><img src="./jersey-maroon.webp" width="1500" height="1177" alt="NOCHTRA 404 mesh jersey in maroon" decoding="async"></figure>
         <div class="hs" id="hs"></div>
         <div class="loupe" aria-hidden="true"><span>x2.4</span></div>
       </div></div>
@@ -643,7 +643,7 @@ OR TRY AGAIN LATER.</span></div>
   <div class="reel" id="reel" tabindex="0" role="group" aria-label="Photo reel. Use left and right arrow keys.">
     <figure class="rf" data-i="0" data-cap="FRAME 01 — MAROON + ROYAL BLUE">
       <div class="fimg" data-hot tabindex="0" role="button" aria-label="Open frame 01">
-        <img class="base" src="img/models-a.jpg" width="960" height="1280" alt="Two people in maroon and royal blue 404 mesh jerseys in front of a graffiti wall at night" decoding="async"><img class="slice" src="img/models-a.jpg" alt="" aria-hidden="true">
+        <img class="base" src="./models-a.jpg" width="960" height="1280" alt="Two people in maroon and royal blue 404 mesh jerseys in front of a graffiti wall at night" decoding="async"><img class="slice" src="./models-a.jpg" alt="" aria-hidden="true">
         <i class="vf a"></i><i class="vf b"></i><i class="vf c"></i><i class="vf d"></i>
         <span class="recl"><i></i>REC</span><span class="tc" data-tc>00:00:00</span>
         <i class="focus"><b>AF</b></i><i class="shutter"></i><span class="saved">SAVED // FRAME 01</span>
@@ -652,7 +652,7 @@ OR TRY AGAIN LATER.</span></div>
     </figure>
     <figure class="rf" data-i="1" data-cap="FRAME 02 — BACK TO BACK">
       <div class="fimg" data-hot tabindex="0" role="button" aria-label="Open frame 02">
-        <img class="base" src="img/models-b.jpg" width="1200" height="1600" alt="Two people back to back wearing maroon and royal blue 404 mesh jerseys against a graffiti wall" loading="lazy" decoding="async"><img class="slice" src="img/models-b.jpg" alt="" aria-hidden="true" loading="lazy">
+        <img class="base" src="./models-b.jpg" width="1200" height="1600" alt="Two people back to back wearing maroon and royal blue 404 mesh jerseys against a graffiti wall" loading="lazy" decoding="async"><img class="slice" src="./models-b.jpg" alt="" aria-hidden="true" loading="lazy">
         <i class="vf a"></i><i class="vf b"></i><i class="vf c"></i><i class="vf d"></i>
         <span class="recl"><i></i>REC</span><span class="tc" data-tc>00:00:00</span>
         <i class="focus"><b>AF</b></i><i class="shutter"></i><span class="saved">SAVED // FRAME 02</span>
@@ -661,7 +661,7 @@ OR TRY AGAIN LATER.</span></div>
     </figure>
     <figure class="rf" data-i="2" data-cap="DETAIL 01 — ROYAL BLUE, 404">
       <div class="fimg" data-hot tabindex="0" role="button" aria-label="Open detail 01">
-        <img class="base" src="img/crop-blue.jpg" width="510" height="680" alt="Close view of the royal blue jersey worn, showing the gold chest emblem and 404 numerals" loading="lazy" decoding="async"><img class="slice" src="img/crop-blue.jpg" alt="" aria-hidden="true" loading="lazy">
+        <img class="base" src="./crop-blue.jpg" width="510" height="680" alt="Close view of the royal blue jersey worn, showing the gold chest emblem and 404 numerals" loading="lazy" decoding="async"><img class="slice" src="./crop-blue.jpg" alt="" aria-hidden="true" loading="lazy">
         <i class="vf a"></i><i class="vf b"></i><i class="vf c"></i><i class="vf d"></i>
         <span class="recl"><i></i>REC</span><span class="tc" data-tc>00:00:00</span>
         <i class="focus"><b>AF</b></i><i class="shutter"></i><span class="saved">SAVED // DETAIL 01</span>
@@ -670,7 +670,7 @@ OR TRY AGAIN LATER.</span></div>
     </figure>
     <figure class="rf" data-i="3" data-cap="DETAIL 02 — MAROON, 404">
       <div class="fimg" data-hot tabindex="0" role="button" aria-label="Open detail 02">
-        <img class="base" src="img/crop-maroon.jpg" width="580" height="773" alt="Close view of the maroon jersey worn, showing the chest emblem and 404 numerals" loading="lazy" decoding="async"><img class="slice" src="img/crop-maroon.jpg" alt="" aria-hidden="true" loading="lazy">
+        <img class="base" src="./crop-maroon.jpg" width="580" height="773" alt="Close view of the maroon jersey worn, showing the chest emblem and 404 numerals" loading="lazy" decoding="async"><img class="slice" src="./crop-maroon.jpg" alt="" aria-hidden="true" loading="lazy">
         <i class="vf a"></i><i class="vf b"></i><i class="vf c"></i><i class="vf d"></i>
         <span class="recl"><i></i>REC</span><span class="tc" data-tc>00:00:00</span>
         <i class="focus"><b>AF</b></i><i class="shutter"></i><span class="saved">SAVED // DETAIL 02</span>
@@ -1306,7 +1306,7 @@ $$('.osd a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();RV.go(
 let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{sizeHero();sizeBands();sizeNoise();barcode();if(A.length)retarget();mqHalf=$('#mqIn').scrollWidth/2;reelUpdate();hasST&&ScrollTrigger.refresh()},200)});
 
 /* ---------- product stages: one per colourway ---------- */
-const IMG={blue:'./jersey-blue.webp',maroon:'img/jersey-maroon.webp'},AR={blue:1167/1500,maroon:1177/1500},DIM={blue:[1500,1167],maroon:[1500,1177]};
+const IMG={blue:'./jersey-blue.webp',maroon:'./jersey-maroon.webp'},AR={blue:1167/1500,maroon:1177/1500},DIM={blue:[1500,1167],maroon:[1500,1177]};
 const CHD={
   blue:{n:'01',name:'ROYAL BLUE',glow:'rgba(65,105,168,.5)',hs:[
     {x:.471,y:.377,s:'r',t:'CHEST EMBLEM',d:'Fine-line NOCHTRA emblem in warm gold, set high on the chest.'},
@@ -1552,7 +1552,7 @@ function gateFX(gate){
 const fontsReady=Promise.race([
   (document.fonts?Promise.all([document.fonts.load('400 120px Michroma'),document.fonts.load('400 16px "Share Tech Mono"')]):Promise.resolve()),
   new Promise(r=>setTimeout(r,2500))]).catch(()=>{});
-const ASSETS=['./jersey-blue.webp','img/jersey-maroon.webp','img/models-a.jpg','img/models-b.jpg','img/crop-blue.jpg','img/crop-maroon.jpg'];
+const ASSETS=['./jersey-blue.webp','./jersey-maroon.webp','./models-a.jpg','./models-b.jpg','./crop-blue.jpg','./crop-maroon.jpg'];
 const BLOG=[[0,'> NOCHTRA // SIGNAL RECEIVER'],[6,'> SWEEPING 87.5 → 404.0 MHz'],[24,'> LOADING TRANSMISSION [JERSEY x2]'],[46,'> LOADING FIELD FRAMES [MODELS x2]'],[66,'> INTERFERENCE ... 63%'],[82,'> CALIBRATING CRT ... OK'],[96,'> CARRIER FOUND']];
 const PAL=['#E5E2E0','#4169A8','#263F78','#8B183F','#64152D','#E5E2E0','#08080B'];
 function runBoot(){
